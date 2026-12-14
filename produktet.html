@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produktet | ShopKS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="promo-bar">🔥 Dërgesë falas për porosi mbi 50€ · Zbritje deri në 30% këtë javë! 🎁</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shop<span>KS</span></a>
+      <button class="menu-toggle" type="button" aria-label="Hap menunë" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Navigimi kryesor">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="produktet.html" aria-current="page">Produktet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a class="btn btn-outline" href="hyrje.html">Hyr</a></li>
+          <li><a class="btn" href="regjistrimi.html">Regjistrohu</a></li>
+          <li><a class="cart-badge" href="shporta.html" title="Shporta ime">🛒 <span id="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Të gjitha produktet</h1>
+    <div class="layout">
+      <aside class="sidebar" aria-label="Filtrat">
+        <form id="filter-form">
+          <h3>Kategoria</h3>
+          <label><input type="radio" name="category" value="" checked> Të gjitha</label>
+          <label><input type="radio" name="category" value="Telefona"> Telefona</label>
+          <label><input type="radio" name="category" value="Laptopë"> Laptopë</label>
+          <label><input type="radio" name="category" value="Elektronikë"> Elektronikë</label>
+          <label><input type="radio" name="category" value="Shtëpi"> Shtëpi</label>
+          <label><input type="radio" name="category" value="Moda"> Moda</label>
+          <h3 style="margin-top:16px">Rendit</h3>
+          <select name="sort" aria-label="Rendit sipas çmimit">
+            <option value="">Parazgjedhur</option>
+            <option value="asc">Çmimi: ulët → lartë</option>
+            <option value="desc">Çmimi: lartë → ulët</option>
+          </select>
+        </form>
+      </aside>
+      <section class="content" aria-label="Lista e produkteve">
+        <div class="products" id="product-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section><h3>ShopKS</h3><p>Dyqani yt online në Kosovë me çmimet më të mira.</p></section>
+      <section><h3>Lidhje</h3><p><a href="index.html">Ballina</a></p><p><a href="produktet.html">Produktet</a></p><p><a href="kontakti.html">Kontakti</a></p><p><a href="shporta.html">Shporta</a></p><p><a href="hyrje.html">Hyr</a></p><p><a href="regjistrimi.html">Regjistrohu</a></p></section>
+      <section><h3>Kontakt</h3><address>Prishtinë, Kosovë<br>+383 44 000 000<br>info@shopks.com</address></section>
+    </div>
+    <p class="copyright">© 2026 ShopKS. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

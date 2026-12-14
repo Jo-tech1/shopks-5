@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ballina | ShopKS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="promo-bar">🔥 Dërgesë falas për porosi mbi 50€ · Zbritje deri në 30% këtë javë! 🎁</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shop<span>KS</span></a>
+      <button class="menu-toggle" type="button" aria-label="Hap menunë" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Navigimi kryesor">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ballina</a></li>
+          <li><a href="produktet.html">Produktet</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+          <li><a class="btn btn-outline" href="hyrje.html">Hyr</a></li>
+          <li><a class="btn" href="regjistrimi.html">Regjistrohu</a></li>
+          <li><a class="cart-badge" href="shporta.html" title="Shporta ime">🛒 <span id="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="slider" aria-label="Ofertat kryesore">
+      <div class="slides">
+        <article class="slide"><div><h2>Teknologji me zbritje deri 30%</h2><p>Telefona, laptopë dhe pajisje elektronike.</p><a class="btn" href="produktet.html?c=Telefona">Blej tani</a></div><div class="slide-emoji">📱</div></article>
+        <article class="slide"><div><h2>Gjithçka për shtëpinë tënde</h2><p>Pajisje shtëpiake me çmime të mira.</p><a class="btn" href="produktet.html?c=Shtëpi">Shiko ofertat</a></div><div class="slide-emoji">🏠</div></article>
+        <article class="slide"><div><h2>Moda e re është këtu</h2><p>Këpucë, çanta dhe aksesorë.</p><a class="btn" href="produktet.html?c=Moda">Zbulo modën</a></div><div class="slide-emoji">👟</div></article>
+      </div>
+      <button class="slider-btn prev" type="button" aria-label="Para">‹</button>
+      <button class="slider-btn next" type="button" aria-label="Pas">›</button>
+      <div class="dots"></div>
+    </section>
+
+    <section aria-labelledby="cat-title">
+      <h2 class="section-title" id="cat-title">Kategoritë</h2>
+      <div class="categories">
+        <a class="category" href="produktet.html?c=Telefona"><span>📱</span>Telefona</a>
+        <a class="category" href="produktet.html?c=Laptopë"><span>💻</span>Laptopë</a>
+        <a class="category" href="produktet.html?c=Elektronikë"><span>🎧</span>Elektronikë</a>
+        <a class="category" href="produktet.html?c=Shtëpi"><span>🏠</span>Shtëpi</a>
+        <a class="category" href="produktet.html?c=Moda"><span>👕</span>Moda</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="feat-title">
+      <h2 class="section-title" id="feat-title">Produkte të veçanta</h2>
+      <div class="products" id="featured-products"></div>
+      <p class="more-link"><a class="btn" href="produktet.html">Shiko të gjitha produktet →</a> <a class="btn btn-outline" href="kontakti.html">Na kontakto</a></p>
+    </section>
+
+    <section aria-labelledby="deals-title">
+      <h2 class="section-title" id="deals-title">🔥 Ofertat e ditës</h2>
+      <div class="products" id="deals"></div>
+    </section>
+
+    <section aria-labelledby="new-title">
+      <h2 class="section-title" id="new-title">✨ Të rejat</h2>
+      <div class="products" id="new-products"></div>
+    </section>
+
+    <section class="perks" aria-label="Përparësitë">
+      <article class="perk"><h3>🚚 Dërgesë e shpejtë</h3><p>1–3 ditë pune</p></article>
+      <article class="perk"><h3>🔒 Pagesë e sigurt</h3><p>Të dhëna të mbrojtura</p></article>
+      <article class="perk"><h3>↩️ Kthim 14 ditë</h3><p>Pa pyetje</p></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section><h3>ShopKS</h3><p>Dyqani yt online në Kosovë me çmimet më të mira.</p></section>
+      <section><h3>Lidhje</h3><p><a href="index.html">Ballina</a></p><p><a href="produktet.html">Produktet</a></p><p><a href="kontakti.html">Kontakti</a></p><p><a href="shporta.html">Shporta</a></p><p><a href="hyrje.html">Hyr</a></p><p><a href="regjistrimi.html">Regjistrohu</a></p></section>
+      <section><h3>Kontakt</h3><address>Prishtinë, Kosovë<br>+383 44 000 000<br>info@shopks.com</address></section>
+    </div>
+    <p class="copyright">© 2026 ShopKS. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
